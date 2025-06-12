@@ -13,6 +13,23 @@
         <p>Score: <span id="score">0</span></p>
         <button id="playAgainButton">Play Again</button>
     </div>
+    <div id="devMenu">
+        <h1>Dev Menu</h1>
+        <p>Can Die: </p> <input id="canDieBox"  type="checkbox"> <br>
+        <p>Player Speed (<span id="playerSpeed">50</span>): </p> <input class="devInput" id="playerSpeedInput" min="1" max="1000" type="range"> <br>
+        <p>Background Speed (<span id="backgroundSpeed">40</span>): </p> <input class="devInput" id="backgroundSpeedInput" min="1" max="1000" type="range"> <br>
+        <p>Jump Force (<span id="jumpForce">90</span>): </p> <input class="devInput" id="jumpForceInput" min="1" max="1000" type="range"> <br>
+        <p>Gravity (<span id="gravity">22</span>): </p> <input class="devInput" id="gravityInput" min="1" max="1000" type="range"> <br>
+        <p class="footer">Changes save once you press close!</p>
+        <button id="close">Close</button>
+    </div>
+    <div id="mainMenu">
+        <h1>Flappy Game</h1>
+        <h2>Choose your difficulty:</h2>
+        <button class="difficultyButton" id="easyButton">Easy</button>
+        <button class="difficultyButton" id="normalButton">Normal</button>
+        <button class="difficultyButton" id="hardButton">Hard</button>
+    </div>
     <script src="index.js"></script>
 </body>
 </html>
