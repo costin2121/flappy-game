@@ -49,8 +49,8 @@ const player = {
   y: 350,
   width: 120,
   height: 120,
-  spriteWidth: 150,
-  spriteHeight: 150,
+  spriteWidth: 80,
+  spriteHeight: 80,
   center: {
     x: 0,
     y: 0
